@@ -1,136 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nasrullah Khan Ferdaus | Portfolio</title>
-
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
+    <div class="page-frame">
+        
+        <!-- Hero Background (Lighter with subtle circles & waves) -->
+        <div class="hero-bg">
+            <div class="bg-wave"></div>
+            <div class="bg-ring ring-1"></div>
+            <div class="bg-ring ring-2"></div>
+            <div class="bg-ring ring-3"></div>
+            <div class="bg-grain"></div>
+        </div>
 
-        <nav>
+        <!-- Navigation Bar (New Pill Style) -->
+        <header class="navbar-wrapper">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h2>Nasrullah Khan Ferdaus</h2>
+                </div>
 
-            <h2>Nasrullah Khan Ferdaus</h2>
+                <div class="nav-divider"></div>
 
-            <ul>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="certificates.html">Certificates</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
 
-                <li>
-                    <a href="index.html" class="active">Home</a>
-                </li>
+                <div class="nav-cta">
+                    <a href="contact.html" class="btn-talk">Let's Talk &rarr;</a>
+                </div>
+            </nav>
+        </header>
 
+        <!-- Hero Section -->
+        <main class="hero-section">
+            <div class="hero-container">
                 
-                <li>
-                    <a href="education.html">Education</a>
-                </li>
+                <!-- LEFT SIDE: Text Content -->
+                <div class="home-content">
+                    <div class="welcome-text">Hi, I'm</div>
+                    <h1>Nasrullah Khan Ferdaus</h1>
+                    <h2>A Passionate Web Developer<br>Crafting Elegant Digital Experiences</h2>
+                    <p class="home-description">
+                        Computer Science & Engineering Undergraduate at Manarat International University.
+                        Exploring technology, software development, and different areas of computer science.
+                    </p>
+                    <div class="home-buttons">
+                        <a href="about.html" class="home-btn primary-btn">About Me</a>
+                    </div>
+                </div>
 
-                <li>
-                    <a href="skills.html">Skills</a>
-                </li>
-
-                <li>
-                    <a href="gallery.html">Gallery</a>
-                </li>
-
-                <li>
-                    <a href="certificates.html">Certificates</a>
-                </li>
-
-                <li>
-                    <a href="contact.html">Contact</a>
-                </li>
-
-            </ul>
-
-        </nav>
-
-    </header>
-
-
-    <!-- Home Section -->
-    <main>
-
-        <section id="home">
-
-            <!-- Profile Photo -->
-            <div class="profile-photo">
-
-                <img
-                    src="images/nasrullah.jpg"
-                    alt="Nasrullah Khan Ferdaus"
-                >
-
-            </div>
-
-
-            <!-- Introduction -->
-
-            <div class="home-content">
-
-                <p class="welcome-text">
-                    Welcome to my portfolio
-                </p>
-
-                <h1>
-                    Hi, I'm <span>Nasrullah Khan Ferdaus</span>
-                </h1>
-
-                <h2>
-                    Computer Science & Engineering Undergraduate
-                </h2>
-
-                <p class="home-description">
-                    Exploring technology, software development,
-                    and different areas of computer science.
-                    Passionate about learning, building,
-                    and growing through technology.
-                </p>
-
-
-                <!-- Home Buttons -->
-
-                <div class="home-buttons">
-
-                    <a
-                        href="about.html"
-                        class="home-btn primary-btn"
-                    >
-                        About Me
-                    </a>
-
-                    <a
-                        href="contact.html"
-                        class="home-btn secondary-btn"
-                    >
-                        Get In Touch
-                    </a>
-
+                <!-- RIGHT SIDE: Profile Image with Pulsing Glow -->
+                <div class="hero-image-wrapper">
+                    <div class="glow-ring"></div>
+                    <div class="profile-photo">
+                        <img src="images/nasrullah.jpg" alt="Nasrullah Khan Ferdaus">
+                    </div>
                 </div>
 
             </div>
 
-        </section>
+            <!-- Social Icons Strip -->
+            <div class="social-strip">
+                <a href="https://github.com/Nasrullah8586" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="https://linkedin.com/in/nasrullah-khan-ferdaus-21422740a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="contact.html" aria-label="Email">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
 
-    </main>
-
-
-    <!--- Footer --->
-
-    <footer>
-
-        <p>
-            © 2026 Nasrullah Khan Ferdaus.
-            All rights reserved.
-        </p>
-
-    </footer>
+            <!-- Footer -->
+            <footer class="hero-footer">
+                <div class="footer-line"></div>
+                <p>© 2026 Nasrullah Khan Ferdaus. All rights reserved.</p>
+                <div class="footer-line"></div>
+            </footer>
+        </main>
+    </div>
 
 </body>
-
 </html>
