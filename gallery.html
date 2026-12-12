@@ -1,641 +1,322 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Gallery | Nasrullah Khan Ferdaus</title>
-
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="gallery.css">
 </head>
-
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav>
+    <div class="page-frame">
+        
+        <!-- Background -->
+        <div class="hero-bg">
+            <div class="bg-wave"></div>
+            <div class="bg-ring ring-1"></div>
+            <div class="bg-ring ring-2"></div>
+            <div class="bg-ring ring-3"></div>
+            <div class="bg-grain"></div>
+        </div>
 
-            <h2>Nasrullah Khan Ferdaus</h2>
-
-            <ul>
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="education.html">Education</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="gallery.html" class="active">Gallery</a></li>
-                <li><a href="certificates.html">Certificates</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <!-- Gallery Section -->
-    <main>
-
-        <section class="gallery-page">
-
-            <div class="gallery-heading">
-
-                <h1>My Gallery</h1>
-
-                <p>
-                    A collection of memorable moments from my
-                    academic, professional and cultural journey.
-                </p>
-
-            </div>
-
-
-            <!-- Filter Buttons -->
-            <div class="gallery-filters">
-
-                <button class="filter-btn active" data-filter="all">
-                    All
-                </button>
-
-                <button class="filter-btn" data-filter="university">
-                    University / Campus
-                </button>
-
-                <button class="filter-btn" data-filter="events">
-                    Events
-                </button>
-
-                <button class="filter-btn" data-filter="cultural">
-                    Cultural Activities
-                </button>
-
-                <button class="filter-btn" data-filter="personal">
-                    Personal / Professional
-                </button>
-
-            </div>
-
-
-            <!-- Gallery Grid -->
-            <div class="gallery-grid">
-
-
-                <!-- University / Campus -->
-
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo1.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            My first speech in front of engineers —
-                            a memorable milestone.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo2.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            The Root@linux powerd by CSE-65,it was 2025 cricket carnival,we are runner up of the
-                            tournament.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo3.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            The Root@linux powerd by CSE-65,it was 2026 cricket carnival, now we are champion of the
-                            tournament.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo4.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            The campion DuoDrive team of the Annual project showcase 2026 powerd by depertment of CSE.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo5.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            The runner up team (Root@MIU) of the Annual project showcase 2026 powerd by depertment of
-                            CSE.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="university">
-
-                    <img src="images/gallery/university/photo6.jpg" alt="University / Campus">
-
-                    <div class="image-overlay">
-
-                        <h3>University / Campus</h3>
-
-                        <p>
-                            The champion team (DuoDrive) of the Annual project showcase 2026 powerd by depertment of
-                            CSE.
-                        </p>
-
-                    </div>
-
+        <!-- Navigation Bar -->
+        <header class="navbar-wrapper">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h2>Nasrullah Khan Ferdaus</h2>
                 </div>
 
+                <div class="nav-divider"></div>
 
-                <!-- Events -->
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="certificates.html">Certificates</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
 
-                <div class="gallery-item" data-category="events">
+                <div class="nav-cta">
+                    <a href="contact.html" class="btn-talk">Let's Talk &rarr;</a>
+                </div>
+            </nav>
+        </header>
 
-                    <img src="images/gallery/events/photo1.jpg" alt="BEAR Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            A memorable experience at BEAR Summit 2026.
-                        </p>
-
-                    </div>
-
+        <!-- Gallery Section -->
+        <main style="position: relative; z-index: 10; flex: 1;">
+            <section class="gallery-page">
+                <div class="gallery-heading">
+                    <h1>My Gallery</h1>
+                    <p>A collection of memorable moments from my academic, professional and cultural journey.</p>
                 </div>
 
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo2.jpg" alt="BEAR Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            Current prime minister Tarique Rahman was also present at the BEAR Summit 2026.
-                        </p>
-
-                    </div>
-
+                <!-- Filter Buttons -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="university">University / Campus</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="cultural">Cultural Activities</button>
+                    <button class="filter-btn" data-filter="personal">Personal / Professional</button>
                 </div>
 
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo3.jpg" alt="BEAR Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            A memorable experience at BEAR Summit 2026.
-                        </p>
-
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <!-- University / Campus -->
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo1.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>My first speech in front of engineers — a memorable milestone.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo2.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>The Root@linux powerd by CSE-65,it was 2025 cricket carnival,we are runner up of the tournament.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo3.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>The Root@linux powerd by CSE-65,it was 2026 cricket carnival, now we are champion of the tournament.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo4.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>The campion DuoDrive team of the Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo5.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>The runner up team (Root@MIU) of the Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="university">
+                        <img src="images/gallery/university/photo6.jpg" alt="University / Campus">
+                        <div class="image-overlay">
+                            <h3>University / Campus</h3>
+                            <p>The champion team (DuoDrive) of the Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
                     </div>
 
-                </div>
-
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo4.jpg" alt="BEAR Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            Current prime minister Tarique Rahman was also present at the BEAR Summit 2026.
-                        </p>
-
+                    <!-- Events -->
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo1.jpg" alt="BEAR Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>A memorable experience at BEAR Summit 2026.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo2.jpg" alt="BEAR Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>Current prime minister Tarique Rahman was also present at the BEAR Summit 2026.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo3.jpg" alt="BEAR Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>A memorable experience at BEAR Summit 2026.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo4.jpg" alt="BEAR Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>Current prime minister Tarique Rahman was also present at the BEAR Summit 2026.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo5.jpg" alt="Islamic literature festival-2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>A day surrounded by books, knowledge, and the beauty of Islamic literature. Visited the Islami Boi Mela 2026 — where every page opens a new door to wisdom and inspiration.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo6.jpg" alt="Mehedi carnival 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>A day filled with colors, creativity, and beautiful memories! Mehedi Carnival 2026 — celebrating art, culture, and the beauty of tradition, one design at a time.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo7.jpg" alt="AI SUMMIT 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>A day of innovation, inspiration, and the future of technology. AI Summit 2026 — where ideas meet action, and the possibilities are limitless.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo8.jpg" alt="4th Engineering Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>4th Engineering Summit 2026 — A gathering of brilliant minds, sharing knowledge and shaping the future of engineering.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="events">
+                        <img src="images/gallery/events/photo9.jpg" alt="4th Engineering Summit 2026">
+                        <div class="image-overlay">
+                            <h3>Events</h3>
+                            <p>4th Engineering Summit 2026 — I meeting with many notable engineers and professors from different universities.</p>
+                        </div>
                     </div>
 
-                </div>
-
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo5.jpg" alt="Islamic literature festival-2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            A day surrounded by books, knowledge, and the beauty of Islamic literature.
-
-                            Visited the Islami Boi Mela 2026 — where every page opens a new door to wisdom and
-                            inspiration.
-                        </p>
-
+                    <!-- Cultural Activities -->
+                    <div class="gallery-item" data-category="cultural">
+                        <img src="images/gallery/cultural/photo1.jpg" alt="July Utsob 2026">
+                        <div class="image-overlay">
+                            <h3>Cultural Activities</h3>
+                            <p>A memorable moment from July Utsob 2026.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="cultural">
+                        <img src="images/gallery/cultural/photo2.jpg" alt="Cultural Activities">
+                        <div class="image-overlay">
+                            <h3>Cultural Activities</h3>
+                            <p>Ifter mahfil 2026 at SOSAS. I met many notable celebrities there.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="cultural">
+                        <img src="images/gallery/cultural/photo3.jpg" alt="Cultural Activities">
+                        <div class="image-overlay">
+                            <h3>Cultural Activities</h3>
+                            <p>Just a beginner, learning one note at a time. Every melody begins with a single step.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="cultural">
+                        <img src="images/gallery/cultural/photo4.jpg" alt="Cultural Activities">
+                        <div class="image-overlay">
+                            <h3>Cultural Activities</h3>
+                            <p>Taking prize from the chariman of the cultural with my team for our performance in the cultural program.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="cultural">
+                        <img src="images/gallery/cultural/photo5.jpg" alt="Cultural Activities">
+                        <div class="image-overlay">
+                            <h3>Cultural Activities</h3>
+                            <p>The upper member of my team (Azadi cultural center).</p>
+                        </div>
                     </div>
 
-                </div>
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo6.jpg" alt="Mehedi carnival 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            A day filled with colors, creativity, and beautiful memories!
-
-                            Mehedi Carnival 2026 — celebrating art, culture, and the beauty of tradition, one design at
-                            a time.
-                        </p>
-
+                    <!-- Personal / Professional -->
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo1.jpg" alt="MIU Debate Club">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>Serving as Office Secretary of the MIU Debate Club.</p>
+                        </div>
                     </div>
-
-                </div>
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo7.jpg" alt="AI SUMMIT 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            A day of innovation, inspiration, and the future of technology.
-
-                            AI Summit 2026 — where ideas meet action, and the possibilities are limitless.
-                        </p>
-
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo2.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>PC bilder Jamal vai</p>
+                        </div>
                     </div>
-
-                </div>
-
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo8.jpg" alt="4th Engineering Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            4th Engineering Summit 2026 — A gathering of brilliant minds, sharing knowledge and shaping
-                            the future of engineering.
-                        </p>
-
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo3.jpg" alt="ATC Tushar vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>Our campus senior ATC Tushar vai.</p>
+                        </div>
                     </div>
-
-                </div>
-
-
-
-                <div class="gallery-item" data-category="events">
-
-                    <img src="images/gallery/events/photo9.jpg" alt="4th Engineering Summit 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Events</h3>
-
-                        <p>
-                            4th Engineering Summit 2026 — I meeting with many notable engineers and professors from
-                            different universities.
-                        </p>
-
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo4.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>This is our campus laibrary's name plate, which is named by our campus's july 2024 warrior martyr-Ahanaf vai.</p>
+                        </div>
                     </div>
-
-                </div>
-                <!-- Cultural Activities -->
-
-                <div class="gallery-item" data-category="cultural">
-
-                    <img src="images/gallery/cultural/photo1.jpg" alt="July Utsob 2026">
-
-                    <div class="image-overlay">
-
-                        <h3>Cultural Activities</h3>
-
-                        <p>
-                            A memorable moment from July Utsob 2026.
-                        </p>
-
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo5.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>I got the runner up crest, by demonstrating my Internet and Web programming course lab's project in Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo6.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>I got the champion crest, by demonstrating my microprocessor, microcontroller and embedded systems lab's project in Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo7.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>This is my project (DuoDrive) of microprocessor, microcontroller and embedded systems lab. Which is automated obstacle avoiding car, which is controlled by microcontroller and ultrasonic sensor. I got the champion crest, by demonstrating this project in Annual project showcase 2026 powerd by depertment of CSE.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo8.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>This our team DuoDrive,and we are the champion team.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="personal">
+                        <img src="images/gallery/personal/photo9.jpg" alt="PCB Jamal vai">
+                        <div class="image-overlay">
+                            <h3>Personal / Professional</h3>
+                            <p>Our project DuoDrive.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item" data-category="cultural">
-
-                    <img src="images/gallery/cultural/photo2.jpg" alt="Cultural Activities">
-
-                    <div class="image-overlay">
-
-                        <h3>Cultural Activities</h3>
-                        <p>
-                            Ifter mahfil 2026 at SOSAS. I met many notable celebrities there.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="cultural">
-
-                    <img src="images/gallery/cultural/photo3.jpg" alt="Cultural Activities">
-
-                    <div class="image-overlay">
-
-                        <h3>Cultural Activities</h3>
-                        <p>
-                            Just a beginner, learning one note at a time. Every melody begins with a single step.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="cultural">
-
-                    <img src="images/gallery/cultural/photo4.jpg" alt="Cultural Activities">
-
-                    <div class="image-overlay">
-
-                        <h3>Cultural Activities</h3>
-                        <p>
-                            Taking prize from the chariman of the cultural with my team for our performance in the
-                            cultural
-                            program.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="cultural">
-
-                    <img src="images/gallery/cultural/photo5.jpg" alt="Cultural Activities">
-
-                    <div class="image-overlay">
-
-                        <h3>Cultural Activities</h3>
-                        <p>
-                            The upper member of my team (Azadi cultural center).
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Personal / Professional -->
-
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo1.jpg" alt="MIU Debate Club">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            Serving as Office Secretary of the MIU Debate Club.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo2.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            PC bilder Jamal vai
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo3.jpg" alt="ATC Tushar vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            Our campus senior ATC Tushar vai.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo4.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            This is our campus laibrary's name plate, which is named by our campus's july 2024 warrior
-                            martyr-Ahanaf vai.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo5.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            I got the runner up crest, by demonstrating my Internet and Web programming course lab's
-                            project in Annual project showcase 2026 powerd by depertment of CSE.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo6.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            I got the champion crest, by demonstrating my microprocessor, microcontroller and embedded
-                            systems lab's project in Annual project showcase 2026 powerd by depertment of CSE.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo7.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            This is my project (DuoDrive) of microprocessor, microcontroller and embedded systems lab.
-                            Which is automated obstacle avoiding car, which is controlled by microcontroller and
-                            ultrasonic sensor. I got the champion crest, by demonstrating this project in Annual project
-                            showcase 2026 powerd by depertment of CSE.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo8.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            This our team DuoDrive,and we are the champion team.
-                        </p>
-
-                    </div>
-
-                </div>
-                <div class="gallery-item" data-category="personal">
-
-                    <img src="images/gallery/personal/photo9.jpg" alt="PCB Jamal vai">
-
-                    <div class="image-overlay">
-
-                        <h3>Personal / Professional</h3>
-
-                        <p>
-                            Our project DuoDrive.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Full Image Viewer -->
-    <div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="Full size image viewer">
-
-        <button class="viewer-close" id="viewerClose" type="button" aria-label="Close image viewer">
-            &times;
-        </button>
-
-        <img id="fullImage" src="" alt="Full size gallery image">
+            </section>
+        </main>
+
+        <!-- Full Image Viewer -->
+        <div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="Full size image viewer">
+            <button class="viewer-close" id="viewerClose" type="button" aria-label="Close image viewer">&times;</button>
+            <img id="fullImage" src="" alt="Full size gallery image">
+        </div>
+
+        <!-- Footer -->
+        <footer class="hero-footer" style="position: relative; z-index: 10; padding: 0 40px 30px;">
+            <div class="footer-line"></div>
+            <p>© 2026 Nasrullah Khan Ferdaus. All rights reserved.</p>
+            <div class="footer-line"></div>
+        </footer>
     </div>
 
-
-
-    <!-- Footer -->
-
-    <footer>
-
-        <p>
-            © 2026 Nasrullah Khan Ferdaus. All rights reserved.
-        </p>
-
-    </footer>
-
-
-    <!-- Gallery Filter Script -->
-
+    <!-- Gallery Filter Script (Unchanged) -->
     <script>
-
-        const filterButtons =
-            document.querySelectorAll(".filter-btn");
-
-        const galleryItems =
-            document.querySelectorAll(".gallery-item");
-
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const galleryItems = document.querySelectorAll(".gallery-item");
 
         filterButtons.forEach(button => {
-
             button.addEventListener("click", () => {
-
-                const filter =
-                    button.getAttribute("data-filter");
-
-
-                filterButtons.forEach(btn => {
-                    btn.classList.remove("active");
-                });
-
+                const filter = button.getAttribute("data-filter");
+                filterButtons.forEach(btn => { btn.classList.remove("active"); });
                 button.classList.add("active");
 
-
                 galleryItems.forEach(item => {
-
-                    const category =
-                        item.getAttribute("data-category");
-
-
-                    if (
-                        filter === "all" ||
-                        category === filter
-                    ) {
-
+                    const category = item.getAttribute("data-category");
+                    if (filter === "all" || category === filter) {
                         item.classList.remove("hidden");
-
                     } else {
-
                         item.classList.add("hidden");
-
                     }
-
                 });
-
             });
-
         });
-
 
         // Full Image Viewer
         const imageViewer = document.getElementById("imageViewer");
@@ -644,11 +325,9 @@
 
         galleryItems.forEach(item => {
             const image = item.querySelector("img");
-
             image.addEventListener("click", () => {
                 fullImage.src = image.src;
                 fullImage.alt = image.alt;
-
                 imageViewer.classList.add("active");
                 document.body.classList.add("viewer-open");
             });
@@ -669,17 +348,10 @@
         });
 
         document.addEventListener("keydown", event => {
-            if (
-                event.key === "Escape" &&
-                imageViewer.classList.contains("active")
-            ) {
+            if (event.key === "Escape" && imageViewer.classList.contains("active")) {
                 closeImageViewer();
             }
         });
-
-
     </script>
-
 </body>
-
 </html>
