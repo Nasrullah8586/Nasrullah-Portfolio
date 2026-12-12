@@ -1,6 +1,19 @@
-/* =================================
-   Certificates Page
-================================= */
+/* =========================================
+   VARIABLES & RESET
+   ========================================= */
+:root {
+    --bg-dark: #8B5E3C;
+    --bg-card: #C6AC8E;
+    --bg-card-light: #D4BBA1;
+
+    --text-dark: #2B1D14;
+    --text-muted: #5E503F;
+    --accent-brown: #3A281C;
+    --accent-gold: #D4A97A;
+
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Inter', sans-serif;
+}
 
 * {
     margin: 0;
@@ -8,608 +21,549 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-
-    font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-
-    background:
-        radial-gradient(
-            circle at 15% 20%,
-            rgba(57, 217, 138, 0.08),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 85% 80%,
-            rgba(57, 217, 138, 0.06),
-            transparent 30%
-        ),
-        #102a24;
-
-    color: #ffffff;
-
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    line-height: 1.6;
     min-height: 100vh;
-}
-
-
-/* =================================
-   Navigation
-================================= */
-
-header {
-
-    width: 100%;
-
-    padding: 22px 6%;
-
-    background:
-        rgba(8, 27, 23, 0.88);
-
-    border-bottom:
-        1px solid rgba(57, 217, 138, 0.15);
-
-    backdrop-filter: blur(10px);
-}
-
-
-nav {
-
-    max-width: 1250px;
-
-    margin: auto;
-
+    overflow-x: hidden;
     display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    gap: 30px;
-}
-
-
-nav h2 {
-
-    color: #39d98a;
-
-    font-size: 23px;
-
-    white-space: nowrap;
-}
-
-
-nav ul {
-
-    list-style: none;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: flex-end;
-
-    flex-wrap: wrap;
-
-    gap: 22px;
-}
-
-
-nav ul li a {
-
-    color: #d5eee3;
-
-    text-decoration: none;
-
-    font-size: 15px;
-
-    transition: 0.3s ease;
-}
-
-
-nav ul li a:hover,
-nav ul li a.active {
-
-    color: #39d98a;
-}
-
-
-/* =================================
-   Main Section
-================================= */
-
-.certificates-page {
-
-    max-width: 1150px;
-
-    margin: auto;
-
-    padding: 75px 30px 90px;
-}
-
-
-/* =================================
-   Heading
-================================= */
-
-.certificates-heading {
-
-    text-align: center;
-
-    margin-bottom: 50px;
-}
-
-
-.certificates-heading h1 {
-
-    font-size: 46px;
-
-    color: #39d98a;
-
-    margin-bottom: 14px;
-}
-
-
-.certificates-heading p {
-
-    max-width: 680px;
-
-    margin: auto;
-
-    color: #b8d8cc;
-
-    font-size: 17px;
-
-    line-height: 1.7;
-}
-
-
-/* =================================
-   Certificate Grid
-================================= */
-
-.certificate-grid {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 25px;
-}
-
-
-/* =================================
-   Certificate Card
-================================= */
-
-.certificate-card {
-
-    background:
-        rgba(255, 255, 255, 0.04);
-
-    border:
-        1px solid rgba(57, 217, 138, 0.15);
-
-    border-radius: 15px;
-
-    overflow: hidden;
-
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-
-.certificate-card:hover {
-
-    transform: translateY(-7px);
-
-    box-shadow:
-        0 15px 35px rgba(0, 0, 0, 0.3),
-        0 0 20px rgba(57, 217, 138, 0.08);
-}
-
-
-/* =================================
-   Certificate Image
-================================= */
-
-.certificate-image {
-
-    position: relative;
-
-    width: 100%;
-
-    height: 270px;
-
-    overflow: hidden;
-
-    cursor: pointer;
-
-    background: #0c211c;
-}
-
-
-.certificate-image img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    display: block;
-
-    transition:
-        transform 0.5s ease;
-}
-
-
-.certificate-image:hover img {
-
-    transform: scale(1.05);
-}
-
-
-/* =================================
-   View Overlay
-================================= */
-
-.view-overlay {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    align-items: center;
-
     justify-content: center;
-
-    background:
-        rgba(0, 0, 0, 0.55);
-
-    opacity: 0;
-
-    transition: opacity 0.3s ease;
-}
-
-
-.certificate-image:hover .view-overlay {
-
-    opacity: 1;
-}
-
-
-.view-overlay span {
-
-    padding: 10px 18px;
-
-    border:
-        1px solid #39d98a;
-
-    border-radius: 25px;
-
-    color: #39d98a;
-
-    background:
-        rgba(8, 27, 23, 0.85);
-
-    font-size: 14px;
-
-    font-weight: bold;
-}
-
-
-/* =================================
-   Certificate Information
-================================= */
-
-.certificate-info {
-
     padding: 20px;
 }
 
-
-.certificate-info h3 {
-
-    color: #ffffff;
-
-    font-size: 18px;
-
-    margin-bottom: 7px;
+/* =========================================
+   PAGE FRAME & BACKGROUND
+   ========================================= */
+.page-frame {
+    width: 100%;
+    max-width: 1400px;
+    min-height: calc(100vh - 40px);
+    background: var(--bg-card);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-card-light) 100%);
+}
+
+.bg-wave {
+    position: absolute;
+    bottom: -10%;
+    left: -10%;
+    width: 120%;
+    height: 50%;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-5deg);
+}
+
+.bg-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(43, 29, 20, 0.08);
+}
+
+.ring-1 {
+    top: -10%;
+    right: -5%;
+    width: 600px;
+    height: 600px;
+}
+
+.ring-2 {
+    bottom: 10%;
+    left: -10%;
+    width: 800px;
+    height: 800px;
+}
+
+.ring-3 {
+    top: 40%;
+    left: 30%;
+    width: 400px;
+    height: 400px;
+    border-color: rgba(43, 29, 20, 0.05);
+}
+
+.bg-grain {
+    position: absolute;
+    inset: 0;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+}
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+.navbar-wrapper {
+    position: relative;
+    z-index: 100;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    padding: 10px 15px 10px 30px;
+    width: 100%;
+    max-width: 1200px;
+    box-shadow: 0 10px 30px rgba(43, 29, 20, 0.08);
+}
+
+.nav-brand h2 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    white-space: nowrap;
+}
+
+.nav-divider {
+    width: 1px;
+    height: 25px;
+    background: rgba(43, 29, 20, 0.2);
+    margin: 0 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex: 1;
+    justify-content: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--text-dark);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--text-dark);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.btn-talk {
+    background: var(--text-dark);
+    color: #fff !important;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(43, 29, 20, 0.2);
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.btn-talk:hover {
+    background: #1a110b;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(43, 29, 20, 0.4);
+}
+
+/* =========================================
+   CERTIFICATES PAGE
+   ========================================= */
+.certificates-page {
+    max-width: 1150px;
+    margin: auto;
+    padding: 40px 30px 90px;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.certificates-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.certificates-heading h1 {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.certificates-heading p {
+    max-width: 680px;
+    margin: auto;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* Certificate Grid */
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Certificate Card */
+.certificate-card {
+    background: rgba(255, 255, 255, 0.25);
+    border: 1.5px solid rgba(58, 40, 28, 0.4); /* Border is now thicker (1.5px) and darker (0.4 opacity) */
+    border-radius: 15px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(43, 29, 20, 0.08); /* Slightly deeper shadow */
+}
+
+.certificate-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(43, 29, 20, 0.2);
+    border-color: var(--accent-brown); /* Solid Chocolate on hover */
+}
+
+/* Certificate Image */
+.certificate-image {
+    position: relative;
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+    cursor: zoom-in;
+    background: var(--bg-card-light);
+}
+
+.certificate-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.certificate-image:hover img {
+    transform: scale(1.05);
+}
+
+/* View Overlay */
+.view-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(20, 15, 10, 0.6);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.certificate-image:hover .view-overlay {
+    opacity: 1;
+}
+
+.view-overlay span {
+    padding: 10px 18px;
+    border: 1px solid var(--accent-gold);
+    border-radius: 25px;
+    color: var(--accent-gold);
+    background: rgba(30, 20, 14, 0.85);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Certificate Information */
+.certificate-info {
+    padding: 20px;
+}
+
+.certificate-info h3 {
+    font-family: var(--font-serif);
+    color: var(--text-dark);
+    font-size: 1.2rem;
+    margin-bottom: 7px;
+    line-height: 1.3;
+}
 
 .certificate-info h4 {
-
-    color: #39d98a;
-
-    font-size: 14px;
-
-    font-weight: normal;
-
+    color: var(--accent-brown);
+    font-size: 0.9rem;
+    font-weight: 600;
     margin-bottom: 8px;
 }
 
-
 .certificate-year {
-
     display: inline-block;
-
-    color: #9fcbb9;
-
-    font-size: 13px;
-
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
     margin-bottom: 10px;
+    background: rgba(58, 40, 28, 0.1);
+    padding: 3px 10px;
+    border-radius: 12px;
 }
 
-
 .certificate-info p {
-
-    color: #b8d8cc;
-
-    font-size: 13px;
-
+    color: var(--text-muted);
+    font-size: 0.9rem;
     line-height: 1.5;
 }
 
-
-/* =================================
-   Full Size Modal
-================================= */
-
+/* =========================================
+   MODAL (Full Size Image)
+   ========================================= */
 .certificate-modal {
-
     position: fixed;
-
     inset: 0;
-
     z-index: 9999;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     padding: 30px;
-
-    background:
-        rgba(0, 0, 0, 0.88);
-
+    background: rgba(10, 9, 8, 0.95);
     opacity: 0;
-
     visibility: hidden;
-
-    transition:
-        opacity 0.3s ease,
-        visibility 0.3s ease;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
-
 .certificate-modal.show {
-
     opacity: 1;
-
     visibility: visible;
 }
 
-
-/* Full Certificate Image */
-
 #full-certificate {
-
     max-width: 92vw;
-
     max-height: 90vh;
-
     width: auto;
-
     height: auto;
-
     object-fit: contain;
-
     border-radius: 8px;
-
-    box-shadow:
-        0 20px 60px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
 }
-
-
-/* =================================
-   Close Button
-================================= */
 
 .close-modal {
-
     position: fixed;
-
     top: 22px;
-
     right: 30px;
-
     width: 45px;
-
     height: 45px;
-
     border: none;
-
     border-radius: 50%;
-
-    background:
-        rgba(57, 217, 138, 0.15);
-
-    color: #39d98a;
-
+    background: rgba(58, 40, 28, 0.5);
+    color: #fff;
     font-size: 32px;
-
     line-height: 1;
-
     cursor: pointer;
-
-    transition: 0.3s ease;
-
+    transition: all 0.3s ease;
     z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-
 .close-modal:hover {
-
-    background: #39d98a;
-
-    color: #0d241e;
-
+    background: var(--accent-gold);
+    color: var(--bg-dark);
     transform: rotate(90deg);
 }
 
-
-/* Prevent page scrolling */
-
 body.modal-open {
-
     overflow: hidden;
 }
 
+/* =========================================
+   FOOTER
+   ========================================= */
+.hero-footer {
+    margin-top: auto;
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    position: relative;
+    z-index: 10;
+}
 
-/* =================================
-   Tablet
-================================= */
+.footer-line {
+    flex: 1;
+    max-width: 200px;
+    height: 1px;
+    background: rgba(43, 29, 20, 0.2);
+}
 
-@media (max-width: 900px) {
-
-    header {
-
-        padding: 20px 25px;
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 992px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        gap: 15px;
     }
 
-
-    nav {
-
-        flex-direction: column;
-
-        gap: 18px;
+    .nav-divider {
+        display: none;
     }
 
-
-    nav ul {
-
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
         justify-content: center;
-
-        gap: 16px 20px;
+        gap: 12px 20px;
+        order: 3;
+        width: 100%;
     }
 
+    .nav-cta {
+        order: 2;
+    }
 
     .certificate-grid {
-
-        grid-template-columns:
-            repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
-
     .certificates-heading h1 {
-
-        font-size: 40px;
+        font-size: 2.5rem;
     }
 }
 
-
-/* =================================
-   Mobile
-================================= */
-
 @media (max-width: 600px) {
-
-    header {
-
-        padding: 18px 15px;
+    body {
+        padding: 10px;
     }
 
+    .navbar-wrapper {
+        padding: 15px 10px;
+    }
 
-    nav h2 {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
 
-        font-size: 20px;
-
+    .nav-brand h2 {
+        font-size: 1.2rem;
         text-align: center;
+        white-space: normal;
     }
 
-
-    nav ul {
-
-        gap: 12px 16px;
+    .btn-talk {
+        padding: 8px 20px;
+        font-size: 0.85rem;
     }
 
-
-    nav ul li a {
-
-        font-size: 14px;
+    .nav-links {
+        gap: 10px 15px;
+        margin-top: 5px;
     }
 
+    .nav-links a {
+        font-size: 0.85rem;
+    }
 
     .certificates-page {
-
-        padding: 55px 18px 70px;
+        padding: 20px 10px 60px;
     }
-
 
     .certificates-heading h1 {
-
-        font-size: 32px;
+        font-size: 2rem;
     }
-
 
     .certificates-heading p {
-
-        font-size: 15px;
+        font-size: 1rem;
     }
 
-
     .certificate-grid {
-
         grid-template-columns: 1fr;
     }
 
-
     .certificate-image {
-
-        height: 260px;
+        height: 240px;
     }
-
-
-    .certificate-info {
-
-        padding: 18px;
-    }
-
 
     .certificate-modal {
-
         padding: 15px;
     }
 
-
     #full-certificate {
-
         max-width: 96vw;
-
         max-height: 85vh;
     }
 
-
     .close-modal {
-
         top: 15px;
-
         right: 15px;
-
         width: 40px;
-
         height: 40px;
-
         font-size: 28px;
+    }
+
+    .hero-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .footer-line {
+        width: 50%;
+        flex: none;
+    }
+
+    html,
+    body {
+        overflow-x: hidden;
+        width: 100%;
     }
 }

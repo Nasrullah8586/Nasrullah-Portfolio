@@ -271,13 +271,15 @@ body {
     gap: 24px;
 }
 
+/* Gallery Item */
 .gallery-item {
     position: relative;
     height: 280px;
     overflow: hidden;
     border-radius: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.3);
     background: rgba(255, 255, 255, 0.1);
+    border: 1.5px solid rgba(58, 40, 28, 0.4); /* Thick chocolate border */
+    box-shadow: 0 4px 15px rgba(43, 29, 20, 0.08); /* Deeper shadow */
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     cursor: zoom-in;
 }
@@ -285,6 +287,7 @@ body {
 .gallery-item:hover {
     transform: translateY(-6px);
     box-shadow: 0 15px 35px rgba(43, 29, 20, 0.2);
+    border-color: var(--accent-brown); /* Solid chocolate on hover */
 }
 
 .gallery-item img {
