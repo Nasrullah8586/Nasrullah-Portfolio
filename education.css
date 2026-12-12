@@ -371,58 +371,52 @@ body {
 
 /* Tablet & Small Laptop */
 @media (max-width: 992px) {
-    .navbar {
-        flex-wrap: wrap;
-        /* বাটন নিচে নামানোর জন্য */
-        justify-content: center;
-        padding: 15px 20px;
-    }
-
-    .nav-divider {
-        display: none;
-    }
-
-    .nav-links {
+    .navbar { 
         display: flex;
-        /* মোবাইলেও সব লিংক দেখাবে */
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        gap: 15px;
+    }
+    
+    .nav-divider { 
+        display: none; 
+    }
+    
+    .nav-links { 
+        display: flex; 
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
-        margin-top: 15px;
-        width: 100%;
-        order: 3;
-        /* লিংকগুলো সবার নিচে থাকবে */
+        gap: 12px 20px;
+        order: 3; 
+        width: 100%; 
     }
-
+    
     .nav-cta {
-        margin-top: 10px;
         order: 2;
-        /* লেটস টক বাটন মাঝখানে থাকবে */
     }
 
-    .education-heading h1 {
-        font-size: 2.5rem;
+    .education-heading h1 { 
+        font-size: 2.5rem; 
     }
 }
 
 /* Mobile Devices */
 @media (max-width: 600px) {
-    body {
-        padding: 10px;
+    body { padding: 10px; }
+    
+    .navbar-wrapper { 
+        padding: 15px 10px; 
     }
-
-    .navbar-wrapper {
-        padding: 15px 10px;
+    
+    .navbar { 
+        flex-direction: column; 
+        gap: 12px;
     }
-
-    .navbar {
-        flex-direction: column;
-        /* সবকিছু ওপর-নিচ করে সাজাবে */
-        gap: 10px;
-    }
-
-    .nav-brand h2 {
-        font-size: 1.2rem;
+    
+    .nav-brand h2 { 
+        font-size: 1.2rem; 
         text-align: center;
         white-space: normal;
     }
@@ -436,10 +430,9 @@ body {
         gap: 10px 15px;
         margin-top: 5px;
     }
-
+    
     .nav-links a {
-        font-size: 0.85rem;
-        /* ছোট স্ক্রিনে ফন্ট সাইজ কমবে */
+        font-size: 0.85rem; 
     }
 
     /* Education Content Fixes */
@@ -454,7 +447,7 @@ body {
     .education-heading h1 {
         font-size: 1.8rem;
     }
-
+    
     .education-heading p {
         font-size: 1rem;
     }
@@ -482,14 +475,12 @@ body {
         font-size: 1.15rem;
         line-height: 1.3;
     }
-
+    
     .education-card a {
         font-size: 0.95rem;
     }
 
-    /* Prevent horizontal scroll */
-    html,
-    body {
+    html, body {
         overflow-x: hidden;
         width: 100%;
     }
