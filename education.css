@@ -5,11 +5,11 @@
     --bg-dark: #8B5E3C;
     --bg-card: #C6AC8E;
     --bg-card-light: #D4BBA1;
-    
+
     --text-dark: #2B1D14;
     --text-muted: #5E503F;
     --accent-brown: #3A281C;
-    
+
     --font-serif: 'Playfair Display', serif;
     --font-sans: 'Inter', sans-serif;
 }
@@ -74,7 +74,7 @@ body {
     left: -10%;
     width: 120%;
     height: 50%;
-    background: radial-gradient(ellipse at center, rgba(255,255,255,0.2) 0%, transparent 70%);
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
     border-radius: 50% 50% 0 0;
     transform: rotate(-5deg);
 }
@@ -259,12 +259,10 @@ body {
     top: 5px;
     bottom: 5px;
     width: 2px;
-    background: linear-gradient(
-        to bottom,
-        rgba(43, 29, 20, 0.1),
-        var(--accent-brown),
-        rgba(43, 29, 20, 0.1)
-    );
+    background: linear-gradient(to bottom,
+            rgba(43, 29, 20, 0.1),
+            var(--accent-brown),
+            rgba(43, 29, 20, 0.1));
 }
 
 /* Timeline Item */
@@ -282,7 +280,8 @@ body {
     height: 22px;
     border-radius: 50%;
     background: var(--accent-brown);
-    border: 4px solid var(--bg-card); /* Matches background */
+    border: 4px solid var(--bg-card);
+    /* Matches background */
     box-shadow: 0 0 0 2px var(--accent-brown), 0 0 15px rgba(58, 40, 28, 0.3);
 }
 
@@ -290,9 +289,11 @@ body {
 .education-card {
     position: relative;
     padding: 30px 35px;
-    background: rgba(255, 255, 255, 0.25); /* Light glass */
+    background: rgba(255, 255, 255, 0.25);
+    /* Light glass */
     border: 1px solid rgba(255, 255, 255, 0.4);
-    border-left: 4px solid var(--accent-brown); /* Accent left border */
+    border-left: 4px solid var(--accent-brown);
+    /* Accent left border */
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(43, 29, 20, 0.08);
     backdrop-filter: blur(5px);
@@ -365,22 +366,85 @@ body {
 }
 
 /* =========================================
-   RESPONSIVE DESIGN
+   RESPONSIVE DESIGN (Mobile & Tablet Fixed)
    ========================================= */
+
+/* Tablet & Small Laptop */
 @media (max-width: 992px) {
-    .nav-links, .nav-divider { display: none; }
-    
-    .education-heading h1 { font-size: 2.5rem; }
+    .navbar {
+        flex-wrap: wrap;
+        /* বাটন নিচে নামানোর জন্য */
+        justify-content: center;
+        padding: 15px 20px;
+    }
+
+    .nav-divider {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        /* মোবাইলেও সব লিংক দেখাবে */
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+        width: 100%;
+        order: 3;
+        /* লিংকগুলো সবার নিচে থাকবে */
+    }
+
+    .nav-cta {
+        margin-top: 10px;
+        order: 2;
+        /* লেটস টক বাটন মাঝখানে থাকবে */
+    }
+
+    .education-heading h1 {
+        font-size: 2.5rem;
+    }
 }
 
+/* Mobile Devices */
 @media (max-width: 600px) {
-    body { padding: 10px; }
-    .navbar-wrapper { padding: 20px; }
-    .navbar { padding: 10px 20px; }
-    .nav-brand h2 { font-size: 1.1rem; }
+    body {
+        padding: 10px;
+    }
 
+    .navbar-wrapper {
+        padding: 15px 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        /* সবকিছু ওপর-নিচ করে সাজাবে */
+        gap: 10px;
+    }
+
+    .nav-brand h2 {
+        font-size: 1.2rem;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .btn-talk {
+        padding: 8px 20px;
+        font-size: 0.85rem;
+    }
+
+    .nav-links {
+        gap: 10px 15px;
+        margin-top: 5px;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+        /* ছোট স্ক্রিনে ফন্ট সাইজ কমবে */
+    }
+
+    /* Education Content Fixes */
     .education-page {
-        padding: 20px 15px 60px;
+        padding: 20px 10px 60px;
     }
 
     .education-heading {
@@ -388,11 +452,15 @@ body {
     }
 
     .education-heading h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+
+    .education-heading p {
+        font-size: 1rem;
     }
 
     .education-timeline {
-        padding-left: 35px;
+        padding-left: 25px;
     }
 
     .education-timeline::before {
@@ -400,17 +468,29 @@ body {
     }
 
     .education-dot {
-        left: -33px;
-        width: 18px;
-        height: 18px;
+        left: -25px;
+        width: 16px;
+        height: 16px;
         top: 25px;
     }
 
     .education-card {
-        padding: 20px 20px;
+        padding: 20px 15px;
     }
 
     .education-card h2 {
-        font-size: 1.25rem;
+        font-size: 1.15rem;
+        line-height: 1.3;
+    }
+
+    .education-card a {
+        font-size: 0.95rem;
+    }
+
+    /* Prevent horizontal scroll */
+    html,
+    body {
+        overflow-x: hidden;
+        width: 100%;
     }
 }
