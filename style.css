@@ -499,26 +499,31 @@ body {
 /* Tablet & Small Laptop */
 @media (max-width: 992px) {
     .navbar { 
-        flex-wrap: wrap; 
-        justify-content: center;
-        padding: 15px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 25px;
+        gap: 15px;
     }
     
-    .nav-divider { display: none; }
+    /* Remove the vertical divider on smaller screens */
+    .nav-divider { 
+        display: none; 
+    }
     
+    /* Allow nav links to wrap and center */
     .nav-links { 
         display: flex; 
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
-        margin-top: 15px;
-        width: 100%; 
+        gap: 12px 20px;
         order: 3; 
+        width: 100%; 
     }
     
     .nav-cta {
-        margin-top: 10px;
-        order: 2; 
+        order: 2;
     }
 
     .hero-container { 
@@ -527,13 +532,13 @@ body {
         gap: 40px; 
     }
     
-    /* This makes the profile picture appear first */
+    /* Profile picture first */
     .hero-image-wrapper {
         order: 1; 
         width: 100%;
     }
 
-    /* This makes the text content appear second */
+    /* Text content second */
     .home-content { 
         order: 2;
         padding-right: 0; 
@@ -570,7 +575,7 @@ body {
     
     .navbar { 
         flex-direction: column; 
-        gap: 10px;
+        gap: 12px;
     }
     
     .nav-brand h2 { 
